@@ -34,7 +34,7 @@
     "run-all": "npm-run-all --parallel test lint:fix"
   },
   "lint-staged": {
-    "**/*.{js, ts, tsx}": [
+    "**/*.{js,ts,tsx}": [
       "yarn format"
     ]
   },
