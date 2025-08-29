@@ -1,0 +1,78 @@
+@media (max-width: 576px) {
+  .DecisionCard {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-score-card-sm-bg.png');
+    background-size: cover;
+    min-height: 100vh;
+    max-height: 100%;
+    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+  }
+}
+
+@media (min-width: 576px) {
+  .DecisionCard {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-score-card-lg-bg.png');
+    background-size: cover;
+    min-height: 100vh;
+    max-height: 100%;
+    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+  }
+}
+.alignment {
+  margin-top: 100px;
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.trophyImage {
+  height: 550px;
+  width: 650px;
+  margin-top: 400px;
+}
+.heading {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 35px;
+  font-weight: bold;
+  margin: 15px;
+}
+.scoreParagraph {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 70px;
+  font-weight: bold;
+  margin: 15px;
+}
+.restartButton {
+  background-color: #cf60c8;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: bold;
+  margin: 15px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-width: 0px;
+  outline: none;
+  cursor: pointer;
+}
+.restartImage {
+  height: 40px;
+  width: 40px;
+  margin: 10px;
+}

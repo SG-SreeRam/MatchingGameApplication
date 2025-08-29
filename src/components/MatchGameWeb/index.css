@@ -1,0 +1,37 @@
+.mainContainer {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-bg.png');
+  background-size: cover;
+  min-height: 90vh;
+  max-height: 100%;
+  padding: 30px;
+}
+.categoryAlignment {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.ImageAlignment {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.Image {
+  margin: 20px;
+  height: 550px;
+  width: 750px;
+  border-radius: 10px;
+}
+.filteredImageContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.thumbnailImage {
+  height: 80px;
+  width: 80px;
+  margin: 15px;
+}

@@ -1,0 +1,17 @@
+.eachCategory {
+  margin: 20px;
+  background-color: transparent;
+  border-width: 0px;
+  outline: none;
+  cursor: pointer;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: 600;
+}
+.listElement1 {
+  list-style-type: none;
+}
+.active-tab .eachCategory {
+  border-bottom: 3px solid #fec653;
+}
